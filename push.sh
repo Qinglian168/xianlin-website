@@ -11,11 +11,19 @@
 #   bash push.sh "本次改动的简要说明"     # 带说明（推荐）
 #   bash push.sh                          # 不带说明会提示输入
 #
-# 线上地址：https://qinglian168.github.io/xianlin-website/
+# 线上地址：https://shinleen.com
 # 部署进度：https://github.com/Qinglian168/xianlin-website/actions
 # ============================================================
 set -e
 cd "$(dirname "$0")"
+
+# 全局 http.https://github.com.proxy 可能指向已失效的本地代理（如 7897）；
+# 统一清空代理覆盖，优先直连 GitHub（2026-12-29 实测直连稳定）。
+export GIT_CONFIG_COUNT=2
+export GIT_CONFIG_KEY_0=http.https://github.com.proxy
+export GIT_CONFIG_VALUE_0=
+export GIT_CONFIG_KEY_1=http.proxy
+export GIT_CONFIG_VALUE_1=
 
 echo "=========================================="
 echo " 贤霖科技官网 - 一键上线"
@@ -38,12 +46,6 @@ if ! command -v node >/dev/null 2>&1; then
   echo "[错误] 未找到 node 命令，无法构建静态站。"
   echo "       请先安装 Node.js：https://nodejs.org"
   exit 1
-fi
-
-if ! nc -z 127.0.0.1 7897 2>/dev/null; then
-  echo "⚠️  未检测到代理服务（127.0.0.1:7897）。"
-  echo "    大陆网络直连 GitHub 会失败，请先打开 Clash Verge 再运行本脚本。"
-  echo ""
 fi
 
 BRANCH=$(git rev-parse --abbrev-ref HEAD)
@@ -129,8 +131,8 @@ esac
     if [ "$pushed" != "1" ]; then
       echo ""
       echo "[错误] 静态文件上传失败。请检查："
-      echo "       1. Clash Verge 是否正常运行（代理端口 7897）"
-      echo "       2. 网络是否稳定"
+      echo "       1. 网络是否可直连 github.com"
+      echo "       2. Git 凭证是否有效（~/.git-credentials）"
       echo "       然后重新运行：bash push.sh \"说明\""
       exit 1
     fi
@@ -142,6 +144,6 @@ echo ""
 echo "=========================================="
 echo " ✓ 上线成功！"
 echo ""
-echo " 线上地址：https://qinglian168.github.io/xianlin-website/"
+echo " 线上地址：https://shinleen.com"
 echo " 约 1 分钟后生效（浏览器按 Cmd+Shift+R 强制刷新）"
 echo "=========================================="
