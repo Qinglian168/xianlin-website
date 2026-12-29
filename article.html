@@ -73,6 +73,12 @@
       font-size: 15px;
       color: var(--gray-600);
     }
+    .article-body .faq-answer {
+      padding-left: 16px;
+      border-left: 2px solid rgba(14, 165, 233, 0.35);
+      color: var(--gray-700);
+      margin-top: -8px;
+    }
     .article-body .article-figure {
       margin: 28px 0;
       text-align: center;
@@ -285,6 +291,11 @@ function renderArticle(article, articles) {
       html += '<h3>' + para.slice(3) + '</h3>';
     } else if (para.startsWith('TIP:')) {
       html += '<div class="tip-box">' + para.slice(4) + '</div>';
+    } else if (para.startsWith('答：')) {
+      html += '<p class="faq-answer">' + para + '</p>';
+    } else if (para.startsWith('问：') && para.includes('答：')) {
+      const [q, ...ans] = para.split('答：');
+      html += '<p>' + q + '</p><p class="faq-answer">答：' + ans.join('答：') + '</p>';
     } else if (para.startsWith('IMG:')) {
       const [src, ...cap] = para.slice(4).split('|');
       html += '<figure class="article-figure"><img src="' + escapeHtml(src) + '" alt="' + escapeHtml(cap.join('|')) + '">' +

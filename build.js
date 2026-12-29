@@ -194,6 +194,11 @@ function buildArticlePage(article, articles) {
       bodyHtml += '<h3>' + escapeHtml(para.slice(3)) + '</h3>';
     } else if (para.startsWith('TIP:')) {
       bodyHtml += '<div class="tip-box">' + escapeHtml(para.slice(4)) + '</div>';
+    } else if (para.startsWith('答：')) {
+      bodyHtml += '<p class="faq-answer">' + escapeHtml(para) + '</p>';
+    } else if (para.startsWith('问：') && para.includes('答：')) {
+      const [q, ...ans] = para.split('答：');
+      bodyHtml += '<p>' + escapeHtml(q) + '</p><p class="faq-answer">答：' + escapeHtml(ans.join('答：')) + '</p>';
     } else if (para.startsWith('IMG:')) {
       const [src, ...cap] = para.slice(4).split('|');
       const caption = cap.join('|');
