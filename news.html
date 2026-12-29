@@ -43,6 +43,19 @@
       font-size: 13px;
       font-weight: 500;
     }
+    .news-pin {
+      display: inline-block;
+      background: #fff3e0;
+      color: #d97706;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .news-card.pinned {
+      border-color: rgba(14, 165, 233, 0.45);
+      box-shadow: 0 6px 26px rgba(14, 165, 233, 0.12);
+    }
     .news-card h3 {
       font-size: 18px;
       color: var(--gray-900);
@@ -205,10 +218,12 @@ function renderNews(list) {
     listEl.innerHTML = '<div class="empty-tip">暂无新闻，请在后台管理中添加。</div>';
     return;
   }
-  listEl.innerHTML = list.map(a => `
-    <article class="news-card" style="cursor:pointer;" onclick="location.href='article.html?id=${a.id}'">
+  const sorted = list.slice().sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
+  listEl.innerHTML = sorted.map(a => `
+    <article class="news-card${a.pinned ? ' pinned' : ''}" style="cursor:pointer;" onclick="location.href='article.html?id=${a.id}'">
       <div class="news-meta">
         <span class="news-date">${escapeHtml(a.date)}</span>
+        ${a.pinned ? '<span class="news-pin">置顶</span>' : ''}
         <span class="news-tag">${escapeHtml(a.tag)}</span>
       </div>
       <h3><a href="article.html?id=${a.id}">${escapeHtml(a.title)}</a></h3>
