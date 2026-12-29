@@ -187,13 +187,18 @@ function buildArticlePage(article, articles) {
   const prev = articles[idx - 1];
   const next = articles[idx + 1];
 
-  // 正文渲染（H3: 小节 / TIP: 提示框）
+  // 正文渲染（H3: 小节 / TIP: 提示框 / IMG: 配图，格式 图片路径|图注）
   let bodyHtml = '';
   (article.body || []).forEach(para => {
     if (para.startsWith('H3:')) {
       bodyHtml += '<h3>' + escapeHtml(para.slice(3)) + '</h3>';
     } else if (para.startsWith('TIP:')) {
       bodyHtml += '<div class="tip-box">' + escapeHtml(para.slice(4)) + '</div>';
+    } else if (para.startsWith('IMG:')) {
+      const [src, ...cap] = para.slice(4).split('|');
+      const caption = cap.join('|');
+      bodyHtml += '<figure class="article-figure"><img src="' + escapeHtml(src) + '" alt="' + escapeHtml(caption) + '">' +
+        (caption ? '<figcaption>' + escapeHtml(caption) + '</figcaption>' : '') + '</figure>';
     } else {
       bodyHtml += '<p>' + escapeHtml(para) + '</p>';
     }

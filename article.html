@@ -73,6 +73,24 @@
       font-size: 15px;
       color: var(--gray-600);
     }
+    .article-body .article-figure {
+      margin: 28px 0;
+      text-align: center;
+    }
+    .article-body .article-figure img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+      display: block;
+      margin: 0 auto;
+    }
+    .article-body .article-figure figcaption {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--gray-500);
+    }
     .article-footer-nav {
       display: flex;
       justify-content: space-between;
@@ -259,7 +277,7 @@ function renderArticle(article, articles) {
   document.getElementById('article-tag').textContent = article.tag;
   document.getElementById('article-title').textContent = article.title;
 
-  // 正文渲染：普通段落 / H3: 小节 / TIP: 提示框（内容按 HTML 渲染，支持简单富文本）
+  // 正文渲染：普通段落 / H3: 小节 / TIP: 提示框 / IMG: 配图（图片路径|图注）
   const bodyEl = document.getElementById('article-body');
   let html = '';
   (article.body || []).forEach(para => {
@@ -267,6 +285,10 @@ function renderArticle(article, articles) {
       html += '<h3>' + para.slice(3) + '</h3>';
     } else if (para.startsWith('TIP:')) {
       html += '<div class="tip-box">' + para.slice(4) + '</div>';
+    } else if (para.startsWith('IMG:')) {
+      const [src, ...cap] = para.slice(4).split('|');
+      html += '<figure class="article-figure"><img src="' + escapeHtml(src) + '" alt="' + escapeHtml(cap.join('|')) + '">' +
+        (cap.length ? '<figcaption>' + escapeHtml(cap.join('|')) + '</figcaption>' : '') + '</figure>';
     } else {
       html += '<p>' + para + '</p>';
     }
