@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>医院无线网络怎么规划？移动护理与影像专网要点 | 深圳市贤霖科技有限公司</title>
+  <meta name="description" content="贤霖科技新闻动态详情 - 行业资讯、公司公告、产品更新、ICT信息化建设干货分享。">
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <style>
+    .article-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .article-head {
+      margin-bottom: 32px;
+    }
+    .article-head .news-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .article-head .news-date {
+      color: var(--gray-500);
+    }
+    .article-head .news-tag {
+      display: inline-block;
+      background: rgba(8, 87, 150, 0.08);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .article-head h1 {
+      font-size: 30px;
+      color: var(--gray-900);
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .article-divider {
+      border: none;
+      border-top: 1px solid var(--gray-200);
+      margin: 32px 0;
+    }
+    .article-body {
+      font-size: 16px;
+      color: var(--gray-700);
+      line-height: 1.9;
+    }
+    .article-body p {
+      margin-bottom: 20px;
+    }
+    .article-body h3 {
+      font-size: 20px;
+      color: var(--gray-900);
+      margin: 28px 0 14px;
+    }
+    .article-body ul {
+      margin: 0 0 20px 20px;
+      padding: 0;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+    }
+    .article-body .tip-box {
+      background: rgba(8, 87, 150, 0.06);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 10px 10px 0;
+      margin: 24px 0;
+      font-size: 15px;
+      color: var(--gray-600);
+    }
+    .article-footer-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--gray-200);
+    }
+    .article-footer-nav a {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .article-footer-nav a:hover {
+      color: var(--accent);
+    }
+    .article-footer-nav .next {
+      text-align: right;
+    }
+    .article-back {
+      display: inline-block;
+      margin-top: 32px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .article-back:hover {
+      color: var(--accent);
+    }
+    @media (max-width: 768px) {
+      .article-head h1 {
+        font-size: 24px;
+      }
+      .article-body {
+        font-size: 15px;
+      }
+      .article-footer-nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .article-footer-nav .next {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo">
+      <img src="../images/logo.jpg" alt="贤霖科技" class="nav-logo-img">
+      <span class="logo-text">贤霖科技</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="../products.html">产品中心</a></li>
+      <li><a href="../solutions.html">解决方案</a></li>
+      <li><a href="../news.html" class="active">新闻动态</a></li>
+      <li><a href="../about.html">关于我们</a></li>
+      <li><a href="../contact.html" class="nav-cta">联系我们</a></li>
+    </ul>
+    <button class="mobile-toggle">☰</button>
+  </div>
+</nav>
+
+<!-- ========== Page Hero ========== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>新闻详情</h1>
+    <p>行业前沿、公司资讯与ICT信息化建设干货</p>
+    <div class="breadcrumb">
+      <a href="../index.html">首页</a>
+      <span>›</span>
+      <a href="../news.html">新闻动态</a>
+      <span>›</span>
+      <span id="breadcrumb-title">文章详情</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 文章内容 ========== -->
+<section>
+  <div class="container">
+    <div class="article-wrap">
+      <article class="article-head">
+        <div class="news-meta">
+          <span class="news-date" id="article-date">2026-09-05</span>
+          <span class="news-tag" id="article-tag">技术分享</span>
+        </div>
+        <h1>医院无线网络怎么规划？移动护理与影像专网要点</h1>
+      </article>
+      <hr class="article-divider">
+      <div class="article-body"><p>医院无线网络规划的核心是「业务分区、病区连续覆盖、漫游不中断」，把移动护理与查房终端放在独立 SSID，并为影像等大流量业务预留有线或高带宽通道，避免共用一张网互相干扰。</p><h3>医疗场景的无线难点：墙体厚、终端移动频繁</h3><p>医院建筑墙体厚、功能分区多，病房、走廊、电梯厅与医技楼之间的信号衰减明显；移动护理 PDA、平板查房车与输液监控终端需要与 HIS 系统保持持续连接，若 AP 间漫游切换不顺畅，容易出现医嘱提交失败或重复确认；加上访客手机、监控与物联网设备同时接入，若不做业务隔离，广播流量与信道争用会直接影响业务终端体验。部分区域还存在电磁兼容要求，AP 点位与发射功率需与医疗设备保持合理距离并按院方规范核验。</p><h3>分层设计：医院无线网络规划的业务分区思路</h3><p>建议采用「核心冗余、按楼栋或功能区汇聚、病区接入 PoE++」的分层结构。核心可选华为 S6730、H3C S5560-EI 等万兆机型，接入按点位规模选华为 S5731-S、锐捷 RG-S5750 或 Cisco Catalyst 9200。无线侧可在华为 AirEngine 6760、锐捷 RG-AP840、Ubiquiti U6-Pro 等企业级 AP 中比选，重点确认 802.11k/v/r 快速漫游、抗同频干扰与多 AP 协同能力；走廊与病区宜采用低功率、多点位方式覆盖，减少跨楼层同频干扰。业务侧至少划分医护无线、物联网设备、影像与办公、访客四类 SSID 与 VLAN，影像 PACS 等大流量业务优先走有线万兆或独立汇聚链路。机柜与布线可参照产品中心（products.html）的 42U 标准机柜与 CommScope 超六类线缆。</p><h3>实施与验收：医院无线网络以业务连续性为底线</h3><p>施工宜避开门诊与查房高峰，按楼栋或病区逐层割接，先完成核心与汇聚冗余、再切换接入与 AP。上线前做一次全病区射频勘测，重点验证病房门后、卫生间外侧、电梯厅与楼梯转角等边缘位置；上线后逐项测试 PDA 扫码、医嘱提交、移动查房跨区漫游与访客隔离策略，并核对 PoE 供电余量与端口台账。涉及医疗设备的区域，应配合院方完成电磁兼容与用电安全确认，不擅自调整发射功率。</p><h3>常见问题解答</h3><p>问：医院无线网络规划为什么要单独划访客 SSID？答：访客终端数量波动大、安全等级低，与医护业务同网会增加广播争用和横向访问风险。独立 SSID 与 VLAN 可隔离流量，也便于后续审计。</p><p>问：移动护理 PDA 偶发掉线，优先查什么？答：先核查 AP 间信号重叠与 802.11k/v/r 漫游配置，再查同频干扰、PoE 供电余量与核心链路拥塞，通常比单纯增加 AP 更有效。</p><p>问：影像数据传输适合走无线吗？答：常规影像调阅与 PACS 回传建议以有线万兆为主，无线承担移动查房与轻量化调阅；大文件与高并发场景应预留独立上联带宽。</p><div class="tip-box">医疗网络改造建议把业务系统清单、终端型号、覆盖盲区与合规要求整理成核查表，再对照华为、H3C、锐捷、Cisco 等品牌参数与供货周期选型；更多场景思路可见解决方案（solutions.html）。</div><p>医院与医疗园区网络选型、现货核对及配套技术支持，欢迎联系深圳市贤霖科技有限公司。团队扎根深圳华强北，常备主流品牌交换机与企业级 AP：13751135101（微信同号）。</p></div>
+
+      <div class="article-footer-nav">
+        <a href="13.html">← 万兆园区网络与 Wi-Fi 7 …</a>
+        <a href="11.html">PoE++ 交换机怎么选？多品牌… →</a>
+      </div>
+      <a href="../news.html" class="article-back">← 返回新闻列表</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section style="background: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%); color: #075985;">
+  <div class="container" style="text-align: center;">
+    <h2 style="color: #075985; margin-bottom: 16px;">获取最新产品与方案资讯</h2>
+    <p style="font-size: 18px; color: rgba(7,89,133,0.85); margin-bottom: 32px;">关注贤霖科技，第一时间获取行业动态、产品到货信息与优惠活动</p>
+    <div class="cta-buttons" style="justify-content: center;">
+      <a href="../contact.html" class="btn btn-primary">订阅资讯 / 立即咨询 →</a>
+      <a href="../products.html" class="btn btn-secondary">浏览产品中心</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Footer ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo">
+          <img src="../images/logo.jpg" alt="贤霖科技" class="nav-logo-img">
+        </a>
+        <p>深圳市贤霖科技有限公司，扎根深圳华强北，ICT网络分销+系统集成双驱动服务商，提供原厂设备直供、方案设计、工程落地、技术运维一站式ICT全链条服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../products.html">产品中心</a></li>
+          <li><a href="../solutions.html">解决方案</a></li>
+          <li><a href="../news.html">新闻动态</a></li>
+          <li><a href="../about.html">关于我们</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>核心业务</h4>
+        <ul>
+          <li><a href="../products.html">网络设备分销</a></li>
+          <li><a href="../solutions.html">机房工程建设</a></li>
+          <li><a href="../solutions.html">综合布线工程</a></li>
+          <li><a href="../solutions.html">系统集成交付</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul>
+          <li>📍 深圳市福田区华强北路1002号赛格广场5层5933</li>
+          <li>👤 联系人：谭先生</li>
+          <li>📞 电话：<a href="tel:13751135101">13751135101（微信同号）</a></li>
+          <li>🕐 周一到周日 9:30-18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 深圳市贤霖科技有限公司 All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>

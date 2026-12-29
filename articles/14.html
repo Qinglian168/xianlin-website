@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>酒店无线网络覆盖怎么做？客房与公共区分区设计 | 深圳市贤霖科技有限公司</title>
+  <meta name="description" content="贤霖科技新闻动态详情 - 行业资讯、公司公告、产品更新、ICT信息化建设干货分享。">
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <style>
+    .article-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .article-head {
+      margin-bottom: 32px;
+    }
+    .article-head .news-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .article-head .news-date {
+      color: var(--gray-500);
+    }
+    .article-head .news-tag {
+      display: inline-block;
+      background: rgba(8, 87, 150, 0.08);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .article-head h1 {
+      font-size: 30px;
+      color: var(--gray-900);
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .article-divider {
+      border: none;
+      border-top: 1px solid var(--gray-200);
+      margin: 32px 0;
+    }
+    .article-body {
+      font-size: 16px;
+      color: var(--gray-700);
+      line-height: 1.9;
+    }
+    .article-body p {
+      margin-bottom: 20px;
+    }
+    .article-body h3 {
+      font-size: 20px;
+      color: var(--gray-900);
+      margin: 28px 0 14px;
+    }
+    .article-body ul {
+      margin: 0 0 20px 20px;
+      padding: 0;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+    }
+    .article-body .tip-box {
+      background: rgba(8, 87, 150, 0.06);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 10px 10px 0;
+      margin: 24px 0;
+      font-size: 15px;
+      color: var(--gray-600);
+    }
+    .article-footer-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--gray-200);
+    }
+    .article-footer-nav a {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .article-footer-nav a:hover {
+      color: var(--accent);
+    }
+    .article-footer-nav .next {
+      text-align: right;
+    }
+    .article-back {
+      display: inline-block;
+      margin-top: 32px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .article-back:hover {
+      color: var(--accent);
+    }
+    @media (max-width: 768px) {
+      .article-head h1 {
+        font-size: 24px;
+      }
+      .article-body {
+        font-size: 15px;
+      }
+      .article-footer-nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .article-footer-nav .next {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo">
+      <img src="../images/logo.jpg" alt="贤霖科技" class="nav-logo-img">
+      <span class="logo-text">贤霖科技</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="../products.html">产品中心</a></li>
+      <li><a href="../solutions.html">解决方案</a></li>
+      <li><a href="../news.html" class="active">新闻动态</a></li>
+      <li><a href="../about.html">关于我们</a></li>
+      <li><a href="../contact.html" class="nav-cta">联系我们</a></li>
+    </ul>
+    <button class="mobile-toggle">☰</button>
+  </div>
+</nav>
+
+<!-- ========== Page Hero ========== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>新闻详情</h1>
+    <p>行业前沿、公司资讯与ICT信息化建设干货</p>
+    <div class="breadcrumb">
+      <a href="../index.html">首页</a>
+      <span>›</span>
+      <a href="../news.html">新闻动态</a>
+      <span>›</span>
+      <span id="breadcrumb-title">文章详情</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 文章内容 ========== -->
+<section>
+  <div class="container">
+    <div class="article-wrap">
+      <article class="article-head">
+        <div class="news-meta">
+          <span class="news-date" id="article-date">2026-09-19</span>
+          <span class="news-tag" id="article-tag">技术分享</span>
+        </div>
+        <h1>酒店无线网络覆盖怎么做？客房与公共区分区设计</h1>
+      </article>
+      <hr class="article-divider">
+      <div class="article-body"><p>酒店无线网络覆盖的关键是「客房重穿透、公共区重并发、业务重隔离」：客房宜沿走廊布置低功率 AP 并控制同频干扰，大堂与宴会厅按高密场景补点，同时把客用无线、IPTV、监控与办公网络分开规划。</p><h3>现场痛点：厚墙体与高密集会并存</h3><p>客房墙体与卫生间对信号衰减明显，AP 装在走廊尽头容易出现房间深处盲区；而大堂、餐厅、会议室与宴会厅在入住高峰或活动期间终端密集，同频争用会让扫码入住、支付与视频通话变慢；此外 IPTV 机顶盒、门锁、监控摄像头与客用终端共网，一旦广播域过大，业务互相拖累，也给后续排障带来困难。若只按建筑面积均匀布点，往往出现客房信号够用但公共区卡顿、或公共区堆 AP 反而同频干扰加重的两难局面。</p><h3>分区设计：酒店无线网络覆盖的布点与选型</h3><p>客房区建议沿走廊错位部署企业级 AP，采用较低发射功率与合理信道规划，让信号依次穿透房门与隔墙，避免相邻楼层同频重叠；大堂、宴会厅与多功能厅按并发终端数增加高密 AP，并预留万兆上联。核心可选华为 S6730、H3C S5560-EI 等机型，接入按楼层规模选华为 S5731-S、锐捷 RG-S5750 或 TP-LINK TL-SG3424；无线侧可对比华为 AirEngine 6760、锐捷 RG-AP840、Ubiquiti U6-Pro 等，重点看多 AP 协同、漫游与供电要求。业务侧划分客用 SSID、员工办公、IPTV 与监控物联网 VLAN，客用无线可开启终端隔离。布线与机柜配套可参考产品中心（products.html）的 CommScope 超六类线缆与 42U 标准机柜。</p><h3>实施与验收：酒店无线网络覆盖如何避开营业高峰</h3><p>施工前按楼层平面图做覆盖仿真，重点核查客房卫生间、转角、电梯厅与宴会厅边缘；割接宜在凌晨或低入住时段逐层推进，先完成核心与汇聚冗余、再切换楼层接入与 AP。上线后逐层实测漫游切换、客房边缘信号、客用与办公隔离策略，并核对 PoE 供电余量、IPTV 组播配置与端口台账；宴会厅建议在模拟满场终端条件下复测吞吐，而非只看空载信号强度。</p><h3>常见问题解答</h3><p>问：酒店客房 AP 装走廊还是装房间内？答：多数酒店沿走廊错位部署低功率 AP 即可覆盖客房，兼顾美观与运维；若墙体特别厚或套房面积大，再局部补室内点位，避免盲目加密。</p><p>问：宴会厅人多就多装 AP 吗？答：不能只加数量。需同步收窄信道、降低发射功率并启用多 AP 协同，否则同频干扰会让总吞吐下降；上联带宽也要预留万兆。</p><p>问：客用无线和 IPTV 为什么要分开？答：IPTV 涉及组播与稳定带宽，客用终端数量波动大且安全等级低。分开 SSID 与 VLAN 可减少广播互相影响，也便于故障隔离。</p><div class="tip-box">建议把楼层平面图、客房墙体材质、公共区最大并发人数和 IPTV 组播需求整理成点位表，再对比华为、H3C、锐捷、Ubiquiti 等品牌的 AP 与交换机参数，避免只按面积估算点位。</div><p>酒店与商业综合体网络选型、现货核对及调试建议，欢迎联系深圳市贤霖科技有限公司。团队扎根深圳华强北，常备多品牌交换机与企业级 AP：13751135101（微信同号）。</p></div>
+
+      <div class="article-footer-nav">
+        <a href="15.html">← 企业防火墙怎么选？多品牌型号与部…</a>
+        <a href="13.html">万兆园区网络与 Wi-Fi 7 … →</a>
+      </div>
+      <a href="../news.html" class="article-back">← 返回新闻列表</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section style="background: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%); color: #075985;">
+  <div class="container" style="text-align: center;">
+    <h2 style="color: #075985; margin-bottom: 16px;">获取最新产品与方案资讯</h2>
+    <p style="font-size: 18px; color: rgba(7,89,133,0.85); margin-bottom: 32px;">关注贤霖科技，第一时间获取行业动态、产品到货信息与优惠活动</p>
+    <div class="cta-buttons" style="justify-content: center;">
+      <a href="../contact.html" class="btn btn-primary">订阅资讯 / 立即咨询 →</a>
+      <a href="../products.html" class="btn btn-secondary">浏览产品中心</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Footer ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo">
+          <img src="../images/logo.jpg" alt="贤霖科技" class="nav-logo-img">
+        </a>
+        <p>深圳市贤霖科技有限公司，扎根深圳华强北，ICT网络分销+系统集成双驱动服务商，提供原厂设备直供、方案设计、工程落地、技术运维一站式ICT全链条服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../products.html">产品中心</a></li>
+          <li><a href="../solutions.html">解决方案</a></li>
+          <li><a href="../news.html">新闻动态</a></li>
+          <li><a href="../about.html">关于我们</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>核心业务</h4>
+        <ul>
+          <li><a href="../products.html">网络设备分销</a></li>
+          <li><a href="../solutions.html">机房工程建设</a></li>
+          <li><a href="../solutions.html">综合布线工程</a></li>
+          <li><a href="../solutions.html">系统集成交付</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul>
+          <li>📍 深圳市福田区华强北路1002号赛格广场5层5933</li>
+          <li>👤 联系人：谭先生</li>
+          <li>📞 电话：<a href="tel:13751135101">13751135101（微信同号）</a></li>
+          <li>🕐 周一到周日 9:30-18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 深圳市贤霖科技有限公司 All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>
