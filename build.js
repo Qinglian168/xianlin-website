@@ -213,10 +213,10 @@ function buildArticlePage(article, articles) {
 
   html = html
     .replace(/<title>[^<]+<\/title>/, `<title>${escapeHtml(article.title)} | 深圳市贤霖科技有限公司</title>`)
-    .replace(/<span id="article-date">[^<]*<\/span>|<span class="article-date" id="article-date">[^<]*<\/span>/,
-      `<span id="article-date">${escapeHtml(article.date)}</span>`)
-    .replace(/<span id="article-tag">[^<]*<\/span>|<span class="article-tag" id="article-tag">[^<]*<\/span>/,
-      `<span id="article-tag">${escapeHtml(article.tag)}</span>`)
+    .replace(/<span(?: class="[^"]*")? id="article-date">[^<]*<\/span>/,
+      `<span class="news-date" id="article-date">${escapeHtml(article.date)}</span>`)
+    .replace(/<span(?: class="[^"]*")? id="article-tag">[^<]*<\/span>/,
+      `<span class="news-tag" id="article-tag">${escapeHtml(article.tag)}</span>`)
     .replace(/<h1 id="article-title"><\/h1>/, `<h1>${escapeHtml(article.title)}</h1>`)
     .replace(/<div class="article-body" id="article-body"><\/div>/, `<div class="article-body">${bodyHtml}</div>`)
     .replace(/<a href="#" id="article-prev">[^<]*<\/a>/, prevEl)
