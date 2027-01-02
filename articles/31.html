@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>企业办公网络改造怎么做？分区组网与设备选型要点 | 深圳市贤霖科技有限公司</title>
+  <meta name="description" content="贤霖科技新闻动态详情 - 行业资讯、公司公告、产品更新、ICT信息化建设干货分享。">
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <style>
+    .article-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .article-head {
+      margin-bottom: 32px;
+    }
+    .article-head .news-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .article-head .news-date {
+      color: var(--gray-500);
+    }
+    .article-head .news-tag {
+      display: inline-block;
+      background: rgba(8, 87, 150, 0.08);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .article-head h1 {
+      font-size: 30px;
+      color: var(--gray-900);
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .article-divider {
+      border: none;
+      border-top: 1px solid var(--gray-200);
+      margin: 32px 0;
+    }
+    .article-body {
+      font-size: 16px;
+      color: var(--gray-700);
+      line-height: 1.9;
+    }
+    .article-body p {
+      margin-bottom: 20px;
+    }
+    .article-body h3 {
+      font-size: 20px;
+      color: var(--gray-900);
+      margin: 28px 0 14px;
+    }
+    .article-body ul {
+      margin: 0 0 20px 20px;
+      padding: 0;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+    }
+    .article-body .tip-box {
+      background: rgba(8, 87, 150, 0.06);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 10px 10px 0;
+      margin: 24px 0;
+      font-size: 15px;
+      color: var(--gray-600);
+    }
+    .article-body .faq-answer {
+      padding-left: 16px;
+      border-left: 2px solid rgba(14, 165, 233, 0.35);
+      color: var(--gray-700);
+      margin-top: -8px;
+    }
+    .article-body .article-figure {
+      margin: 28px 0;
+      text-align: center;
+    }
+    .article-body .article-figure img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+      display: block;
+      margin: 0 auto;
+    }
+    .article-body .article-figure figcaption {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--gray-500);
+    }
+    .article-footer-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--gray-200);
+    }
+    .article-footer-nav a {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .article-footer-nav a:hover {
+      color: var(--accent);
+    }
+    .article-footer-nav .next {
+      text-align: right;
+    }
+    .article-back {
+      display: inline-block;
+      margin-top: 32px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .article-back:hover {
+      color: var(--accent);
+    }
+    @media (max-width: 768px) {
+      .article-head h1 {
+        font-size: 24px;
+      }
+      .article-body {
+        font-size: 15px;
+      }
+      .article-footer-nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .article-footer-nav .next {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo">
+      <img src="../images/logo.jpg" alt="贤霖科技" class="nav-logo-img">
+      <span class="logo-text">贤霖科技</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="../products.html">产品中心</a></li>
+      <li><a href="../solutions.html">解决方案</a></li>
+      <li><a href="../news.html" class="active">新闻动态</a></li>
+      <li><a href="../about.html">关于我们</a></li>
+      <li><a href="../contact.html" class="nav-cta">联系我们</a></li>
+    </ul>
+    <button class="mobile-toggle">☰</button>
+  </div>
+</nav>
+
+<!-- ========== Page Hero ========== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>新闻详情</h1>
+    <p>行业前沿、公司资讯与ICT信息化建设干货</p>
+    <div class="breadcrumb">
+      <a href="../index.html">首页</a>
+      <span>›</span>
+      <a href="../news.html">新闻动态</a>
+      <span>›</span>
+      <span id="breadcrumb-title">文章详情</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 文章内容 ========== -->
+<section>
+  <div class="container">
+    <div class="article-wrap">
+      <article class="article-head">
+        <div class="news-meta">
+          <span class="news-date" id="article-date">2027-01-02</span>
+          <span class="news-tag" id="article-tag">技术分享</span>
+        </div>
+        <h1>企业办公网络改造怎么做？分区组网与设备选型要点</h1>
+      </article>
+      <hr class="article-divider">
+      <div class="article-body"><p>企业办公网络改造的核心，是先按工位、会议室、访客与机房分区梳理业务流，再以万兆上联、PoE++ 交换机与企业级 AP 重组分层拓扑，最后按楼层分批割接，兼顾稳定与扩容。</p><h3>现场痛点：高密度工位、会议室与访客流量混跑</h3><p>总部办公楼与研发中心常见的问题是沿用早期百兆接入与超五类布线，工位密度提升后，云桌面、视频会议、无线投屏与 IP 话机争抢带宽；会议室与开放办公区缺少信道规划，相邻 AP 同频干扰，楼层间移动时视频会议易卡顿。访客网络、门禁与摄像头共用广播域，既有安全隐患，也让广播风暴波及办公终端。部分弱电间未按高功率 AP 核算 PoE 供电预算，加装设备后反复重启；老交换机不支持 VLAN 与 QoS，故障只能逐点排查。</p><h3>网络拓扑与设备选型：企业办公网络改造的分层组合</h3><p>通用架构是「核心万兆、汇聚冗余、接入 PoE++、业务分 SSID」。核心层可在华为 S6730 数据中心交换机、H3C S5560-EI 交换机中比选，关注万兆上联与链路聚合；接入与汇聚常见组合为华为 S5731-S 系列交换机、锐捷 RG-S5750 交换机、Cisco Catalyst 9200、TP-LINK TL-SG3424，需核对端口密度、网管能力与 802.3at/802.3bt 供电余量。出口侧可搭配华为 USG6500E 防火墙、H3C SecPath 防火墙、华为 NetEngine AR6280 或 H3C MSR36-40 路由器，并按分支互联需求评估 VPN 能力。</p><p>无线侧结合工位密度，在华为 AirEngine 6760、锐捷 RG-AP840、Ubiquiti U6-Pro、TP-LINK TL-AP4650GC 等企业级 AP 中比选，重点关注 802.11k/v/r 快速漫游、2.5G 上行与无线控制器统一纳管；终端批量支持 Wi-Fi 7 时再评估 MLO 多链路与 6GHz 频谱条件。布线配套参照产品中心（products.html）的 CommScope 超六类线缆、24口配线架、万兆光模块与 42U 标准网络机柜，弱电间核对 UPS 不间断电源。业务上按 VLAN 与独立 SSID 隔离办公、访客、语音与视频监控，配合 QoS 与 802.1X 认证，为 Yealink MeetingEye 500、Yealink CP960 会议电话预留低时延通道；详见解决方案（solutions.html）。</p><h3>实施与割接要点：按楼层分区、先备后切</h3><p>施工前先做射频勘测与点位仿真，标出承重墙、玻璃隔断、电梯井与会议室人群等干扰源。割接遵循「先备后切、分区分批」：先完成核心、汇聚、防火墙策略与路由预配置，再按楼层逐区切换接入交换机与 AP，尽量安排在低峰窗口。上线时统一固件与无线控制器参数，控制单 AP 发射功率与信道宽度；割接后复核 PoE 供电余量、漫游切换、QoS 策略与门禁联动，并留存拓扑图与端口台账。</p><h3>优化后效果：企业办公网络改造带来的三项改善</h3><p>改造后通常由「能连上」转向「稳定好用」：一是高密度工位与会议室体验更平稳，视频会议、云桌面与无线投屏卡顿减少；二是办公、访客、语音与监控分区隔离后广播域收敛，安全边界与准入审计更清晰；三是统一网管配合端口台账，故障定位可按 AP、VLAN 与端口快速收敛，后续扩容也可平滑推进。</p><h3>相关产品与选型覆盖范围</h3><p>按产品中心（products.html）与解决方案（solutions.html）的选型对照口径，办公项目需一并核对接入交换机、汇聚交换机、核心交换机、网管交换机、PoE 交换机，以及千兆、2.5G、万兆、SFP+ 光口与 802.3af/802.3at/802.3bt 供电规格，避免只按端口数量估算预算。</p><p>具体型号可在 华为 S5731-S 系列交换机、H3C S5560-EI 交换机、锐捷 RG-S5750 交换机、Cisco Catalyst 9200、华为 USG6000E 防火墙、Cisco ISR 4321 路由器、华为 AirEngine 6760、锐捷 RG-AP840、Ubiquiti U6-Pro、海康威视 DS-2CD3T86、大华 DH-IPC-HFW5442、Yealink MeetingEye 500、Grandstream GXV3370、Dell PowerEdge R750 等之间交叉比选，并按 Wi-Fi 6、Wi-Fi 7、无线控制器、光纤跳线、UPS 不间断电源、机房精密空调与信创国产化等要求核对兼容与备件，减少多品牌混网带来的运维成本。</p><h3>常见问题解答</h3><p>问：企业办公网络改造应该先动无线还是先动有线？</p><p class="faq-answer">答：先梳理有线主干、弱电间供电与上行带宽，再规划无线点位与信道。若接入交换机不支持 VLAN 与 PoE 预算，先加 AP 往往只是把瓶颈挪到供电和上行。</p><p>问：办公楼选 Wi-Fi 6 还是 Wi-Fi 7 企业级 AP？</p><p class="faq-answer">答：终端仍以 Wi-Fi 5/6 为主时，优先把覆盖、漫游与回传带宽做扎实；若已批量部署支持 MLO 的终端，可结合 6GHz 政策评估 Wi-Fi 7。</p><p>问：改造割接怎样避免影响正在进行的视频会议？</p><p class="faq-answer">答：按楼层分区分批推进，先完成核心、汇聚与防火墙策略预配置，再在低峰窗口切换接入交换机与 AP；割接前后核对 QoS 与漫游记录，便于快速回退。</p><div class="tip-box">立项前建议把「终端类型与接入认证、工位与会议室密度、弱电间 PoE 供电与上行条件、视频会议 QoS、扩容空间」列成清单，再对比华为、H3C、Cisco、锐捷、TP-LINK、Ubiquiti 等品牌的实测参数与供货周期，避免只按标称速率决策。</div><p>企业办公网络改造的设备选型、现货核对与分区割接方案，欢迎联系深圳市贤霖科技有限公司。团队扎根深圳华强北，常备主流品牌交换机、企业级 AP、防火墙与布线产品，可提供清单整理与选型支持：13751135101（微信同号）。</p></div>
+
+      <div class="article-footer-nav">
+        <a href="29.html">← 贤霖科技获思科 Register…</a>
+        <a href="9.html">仓储物流网络优化怎么做？无线漫游… →</a>
+      </div>
+      <a href="../news.html" class="article-back">← 返回新闻列表</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section style="background: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%); color: #075985;">
+  <div class="container" style="text-align: center;">
+    <h2 style="color: #075985; margin-bottom: 16px;">获取最新产品与方案资讯</h2>
+    <p style="font-size: 18px; color: rgba(7,89,133,0.85); margin-bottom: 32px;">关注贤霖科技，第一时间获取行业动态、产品到货信息与优惠活动</p>
+    <div class="cta-buttons" style="justify-content: center;">
+      <a href="../contact.html" class="btn btn-primary">订阅资讯 / 立即咨询 →</a>
+      <a href="../products.html" class="btn btn-secondary">浏览产品中心</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Footer ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo">
+          <img src="../images/logo.jpg" alt="贤霖科技" class="nav-logo-img">
+        </a>
+        <p>深圳市贤霖科技有限公司，扎根深圳华强北，ICT网络分销+系统集成双驱动服务商，提供原厂设备直供、方案设计、工程落地、技术运维一站式ICT全链条服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../products.html">产品中心</a></li>
+          <li><a href="../solutions.html">解决方案</a></li>
+          <li><a href="../news.html">新闻动态</a></li>
+          <li><a href="../about.html">关于我们</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>核心业务</h4>
+        <ul>
+          <li><a href="../products.html">网络设备分销</a></li>
+          <li><a href="../solutions.html">机房工程建设</a></li>
+          <li><a href="../solutions.html">综合布线工程</a></li>
+          <li><a href="../solutions.html">系统集成交付</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul>
+          <li>📍 深圳市福田区华强北路1002号赛格广场5层5933</li>
+          <li>👤 联系人：谭先生</li>
+          <li>📞 电话：<a href="tel:13751135101">13751135101（微信同号）</a></li>
+          <li>🕐 周一到周日 9:30-18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 深圳市贤霖科技有限公司 All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>
